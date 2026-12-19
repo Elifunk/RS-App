@@ -1,0 +1,8 @@
+{
+  "appId": "de.grundschule.satzdestages",
+  "appName": "Der Satz des Tages",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

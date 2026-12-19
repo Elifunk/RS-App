@@ -1,0 +1,8 @@
+Lege hier die beiden kostenlosen Andika-Schriftdateien (SIL Open Font License) ab:
+- Andika-Regular.ttf
+- Andika-Bold.ttf
+
+Download-Quelle (offiziell / Google Fonts):
+1. https://software.sil.org/andika/download/
+   oder
+2. https://fonts.google.com/specimen/Andika ("Get font" -> ZIP entpacken -> die beiden .ttf-Dateien hier ablegen)
