@@ -33,7 +33,7 @@ jobs:
           fi
           mkdir -p www/fonts
           cp -f Andika-*.ttf www/fonts/ 2>/dev/null || true
-        if [ -f "icon.png" ]; then
+                    if [ -f "icon.png" ]; then
             for d in android/app/src/main/res/mipmap-*; do
               [ -d "$d" ] || continue
               cp -f icon.png "$d/ic_launcher.png" || true
@@ -41,6 +41,7 @@ jobs:
               cp -f icon.png "$d/ic_launcher_foreground.png" || true
             done
           fi
+
 
           npx cap sync android
 
