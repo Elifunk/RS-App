@@ -33,6 +33,13 @@ jobs:
           fi
           mkdir -p www/fonts
           cp -f Andika-*.ttf www/fonts/ 2>/dev/null || true
+          if [ -f "icon.png" ]; then
+            for d in android/app/src/main/res/mipmap-*; do
+              cp -f icon.png "$d/ic_launcher.png"
+              cp -f icon.png "$d/ic_launcher_round.png"
+              cp -f icon.png "$d/ic_launcher_foreground.png"
+            done
+          fi
           npx cap sync android
 
       - name: Build Debug APK
@@ -46,4 +53,3 @@ jobs:
         with:
           name: satz-des-tages-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
-
